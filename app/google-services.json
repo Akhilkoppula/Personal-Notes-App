@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "83960764385",
+    "project_id": "personal-notes-13801",
+    "storage_bucket": "personal-notes-13801.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:83960764385:android:418577751a166b22c424a0",
+        "android_client_info": {
+          "package_name": "com.example.personalnotes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLFvhquk8QSgWOGAWjZHataxZvKG8H9ok"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
